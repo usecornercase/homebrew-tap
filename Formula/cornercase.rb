@@ -1,25 +1,25 @@
 class Cornercase < Formula
   desc "A terminal multiplexer for projects, git worktrees and coding agents, driven by the mouse"
   homepage "https://github.com/usecornercase/cornercase-terminal"
-  version "0.14.13"
+  version "0.14.14"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/usecornercase/cornercase-terminal/releases/download/v0.14.13/cornercase-aarch64-apple-darwin.tar.gz"
-      sha256 "210ad15d80b4feb05e36bf4077060059f63690b0b48cc2fd2199fdaa1a94be9a"
+      url "https://github.com/usecornercase/cornercase-terminal/releases/download/v0.14.14/cornercase-aarch64-apple-darwin.tar.gz"
+      sha256 "a1e10d375910bd333879b962cff5b697f83d37972459be4498b286aa3fe3e4ff"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/usecornercase/cornercase-terminal/releases/download/v0.14.13/cornercase-x86_64-apple-darwin.tar.gz"
-      sha256 "a543063ac2a4cc81a300c37ac90fd4ff5cd1c5dd5c1f1dcf0130a47c3bece20f"
+      url "https://github.com/usecornercase/cornercase-terminal/releases/download/v0.14.14/cornercase-x86_64-apple-darwin.tar.gz"
+      sha256 "af4b301a36356bbd33f98481f6b1199844fed59e3ae4631a54fc60df853e6dff"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/usecornercase/cornercase-terminal/releases/download/v0.14.13/cornercase-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "efaa805924dee6c4538a8054e1d7ecd06ac42259bb5113d2be58b10ebafb861a"
+      url "https://github.com/usecornercase/cornercase-terminal/releases/download/v0.14.14/cornercase-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0a4ecdadee4634de418426337d7f7761cbc537b2683ad9e6551fe5f0d1d4408d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/usecornercase/cornercase-terminal/releases/download/v0.14.13/cornercase-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3506015dd59724efe85f7f0493e47375c6c5fd6bea49f512c92efd7a62a4d16b"
+      url "https://github.com/usecornercase/cornercase-terminal/releases/download/v0.14.14/cornercase-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cd40e54d92c31ce6677a7634d733f68cb59cebaf6365e79f32548d81d53f4269"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
